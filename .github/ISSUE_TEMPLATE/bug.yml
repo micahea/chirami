@@ -1,0 +1,15 @@
+name: Something isn't working
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: "What did you do, and what did you expect instead?" }
+    validations: { required: true }
+  - type: input
+    id: browser
+    attributes: { label: Browser and system, placeholder: "Firefox 162 on Windows 11" }
+    validations: { required: true }
+  - type: input
+    id: site
+    attributes: { label: Which website?, description: "Leave this blank if it's private." }
